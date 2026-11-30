@@ -61,4 +61,58 @@ O sistema possui as seguintes operações:
 3. **Sacar:** realiza retiradas respeitando as regras de cada tipo de conta.
 4. **Consultar saldo:** apresenta o saldo disponível de uma conta.
 5. **Aplicar juros:** permite aplicar juros em uma conta poupança.
-6. **Consultar dados da conta:** ex
+6. **Consultar dados da conta:** exibe as informações de uma conta específica.
+7. **Listar contas:** apresenta todas as contas cadastradas.
+8. **Consultar histórico:** mostra as operações realizadas durante a execução, acompanhadas de data e horário.
+0. **Sair:** encerra o programa.
+
+### Diferenças entre os tipos de conta
+
+**Conta Corrente**
+- Permite realizar saques utilizando o saldo disponível e o limite de cheque especial.
+- Possui um limite adicional definido no momento da criação.
+
+**Conta Poupança**
+- Permite realizar saques somente quando existe saldo suficiente.
+- Possui uma taxa de juros que pode ser aplicada ao saldo.
+
+## Como compilar
+
+É necessário ter um compilador C++ instalado, como o **G++**.
+
+No terminal, dentro da pasta do projeto, execute:
+
+```bash
+g++ -std=c++17 main.cpp Conta.cpp ContaCorrente.cpp ContaPoupanca.cpp -o caixa
+```
+
+Esse comando compila os quatro arquivos `.cpp` e gera um executável chamado `caixa`.
+
+## Como executar
+
+No Linux, execute:
+
+```bash
+./caixa
+```
+
+No Windows, execute:
+
+```bash
+caixa.exe
+```
+
+Após iniciar, o programa apresentará o menu principal com as operações disponíveis.
+
+## Tecnologias utilizadas
+
+- Linguagem: C++
+- Padrão: C++17
+- Compilador: G++
+- Organização: arquivos de cabeçalho (`.h`) e implementação (`.cpp`)
+
+## Observação final
+
+Este projeto possui finalidade acadêmica e busca demonstrar a aplicação dos conceitos de Programação Orientada a Objetos em C++.
+
+A implementação não utiliza banco de dados nem persistência em arquivos. O armazenamento das contas e do histórico é feito em memória, mantendo o projeto limitado aos conteúdos estudados até o momento.
